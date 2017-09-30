@@ -1,1 +1,1 @@
-## Share folder on windows host
+## [[VMware share folder mount|VMware share folder mount]]
