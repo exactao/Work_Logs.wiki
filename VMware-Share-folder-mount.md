@@ -8,6 +8,7 @@ To fixed the issue. I search on the internet and get the [way](https://askubuntu
     git clone https://github.com/rasa/vmware-tools-patches.git
     cd vmware-tools-patches
     ./patched-open-vm-tools.sh
+    mkdir /mnt/hgfs
     sudo vmhgfs-fuse -o allow_other,umask=000,sync_read .host:/ /mnt/hgfs/
 Put the last command at the last line of ~/.bashrc, to automatically mount share folder (which can be enabled in vmware playing vm setting) during the booting time.
 
