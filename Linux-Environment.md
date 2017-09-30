@@ -1,1 +1,1 @@
-# Vmware share folder
+## Share folder on windows host
