@@ -39,5 +39,5 @@
 ## Reference
   https://my.oschina.net/wenhaowu/blog/197985
   https://balau82.wordpress.com/2010/04/12/booting-linux-with-u-boot-on-qemu-arm/
-  http://blog.csdn.net/xueli1991/article/details/51658162
+  http://blog.csdn.net/xueli1991/article/details/51658162  
   https://www.linux.com/learn/wake-linux-rtc-alarm-clock
