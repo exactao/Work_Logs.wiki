@@ -71,7 +71,8 @@ run the qemu by the below script
 
  ## How to know when linux wake up
   pm-utils should be installed
-  the program under the path /etc/pm/sleep.d/ or /usr/lib/pm-utils/sleep.d will be invoked when linux wake up from suspend state. see [pm-action (8)](https://linux.die.net/man/8/pm-action) for detail.
+  the program under the path /etc/pm/sleep.d/ or /usr/lib/pm-utils/sleep.d will be invoked when linux wake up from suspend state. see [pm-action (8)](https://linux.die.net/man/8/pm-action) for detail. pm-utils (pm-action) is under
+the license of GPL2. So the detail of it should be investigation and find a simple way to instead of it.
   
    
 
