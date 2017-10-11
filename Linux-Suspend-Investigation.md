@@ -19,6 +19,7 @@
     $ cd ../linux-source-3.13.0
     $ make menuconfig
     $ make  
+ set the menuconfig to support suspend to ram in kernel
 
  create cramfs as ramdisk by run below script
 
@@ -64,7 +65,15 @@ run the qemu by the below script
     fi
 
     
-    
+ ## How to suspend linux to RAM
+    $ rtcwake -s 10 -m mem  
+ rtcwake is supported by busybox
+
+ ## How to know when linux wake up
+  pm-utils should be installed
+  the program under the path /etc/pm/sleep.d/ or /usr/lib/pm-utils/sleep.d will be invoked when linux wake up from suspend state. see [pm-action (8)](https://linux.die.net/man/8/pm-action) for detail.
+  
+   
 
 
 
