@@ -66,6 +66,7 @@ run the qemu by the below script
 
     
  ## How to suspend linux to RAM
+    $ cat /sys/power/state
     $ rtcwake -s 10 -m mem  
  rtcwake is supported by busybox
 
@@ -88,3 +89,4 @@ the license of GPL2. So the detail of it should be investigation and find a simp
   https://balau82.wordpress.com/2010/04/12/booting-linux-with-u-boot-on-qemu-arm/
   http://blog.csdn.net/xueli1991/article/details/51658162  
   https://www.linux.com/learn/wake-linux-rtc-alarm-clock
+  https://www.kernel.org/doc/Documentation/ABI/testing/sysfs-power
